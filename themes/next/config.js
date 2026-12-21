@@ -13,13 +13,13 @@ const CONFIG = {
   NEXT_POST_LIST_PREVIEW: false, // 显示文章预览
   NEXT_POST_LIST_SUMMARY: false, // 显示用户自定义摘要，有预览时优先只展示预览
 
-  NEXT_PREVIEW_TAG_COUNT: 20, // 首页最多展示的标签数量，0为不限制
+  NEXT_PREVIEW_TAG_COUNT: 24, // 首页最多展示的标签数量，0为不限制
   NEXT_PREVIEW_CATEGORY_COUNT: 16, // 首页最多展示的分类数量，0为不限制
   NEXT_POST_HEADER_IMAGE_VISIBLE: false, // 文章详情页是否显示封面图
 
   // 右侧组件
   NEXT_RIGHT_BAR: true, // 是否显示右侧栏
-  NEXT_RIGHT_LATEST_POSTS: false, // 右侧栏最新文章
+  NEXT_RIGHT_LATEST_POSTS: true, // 右侧栏最新文章
   NEXT_RIGHT_CATEGORY_LIST: true, // 右侧边栏文章分类列表
   NEXT_RIGHT_TAG_LIST: true, // 右侧边栏标签分类列表
   NEXT_RIGHT_AD: false, // 右侧广告
